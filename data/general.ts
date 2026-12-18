@@ -22,6 +22,7 @@ export const NAV_ITEMS = [
   { label: "Articles", href: "/#articles" },
   { label: "Contact", href: "/#contact" },
   { label: "Class-Schedule", href: "/class" },
+  { label: "SLI", href: "/sli" },
 ];
 
 export const TECH_STACK = [
@@ -655,4 +656,4 @@ export const INSTITUTE_SCHEDULES: InstituteItem[] = [
 
 export const PERSONAL_NUMBER = "+94778252292"
 export const PERSONAL_EMAIL = "rangabandara1729@gmail.com"
-export const CV_LINK = "https://drive.google.com/file/d/105RKLxIvzn9USacxAFNTMVCLaF8FrniA/view?usp=drive_link"
+export const CV_LINK = "https://drive.google.com/file/d/1h3H05Qe74vNcQu6xcGt2yA0sUIIi11Wl/view?usp=drive_link"
