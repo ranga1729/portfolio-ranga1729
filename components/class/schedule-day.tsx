@@ -1,6 +1,6 @@
 import { CalendarDays } from "lucide-react";
-import type { ClassDaySchedule } from "@/types/general";
 import ClassSession from "./class-session";
+import { ClassDaySchedule } from "@/types/class";
 
 interface ScheduleDayProps {
   schedule: ClassDaySchedule;

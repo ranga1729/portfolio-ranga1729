@@ -1,5 +1,5 @@
+import { ARTICLES } from "@/data/articles";
 import {
-  ARTICLES,
   PERSONAL_EMAIL,
   PERSONAL_NUMBER,
   SOCIAL_LINKS,

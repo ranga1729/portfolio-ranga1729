@@ -1,4 +1,4 @@
-import { ArticleItem } from "@/types/general";
+import { ArticleItem } from "@/types/articles";
 import ArticleCard from "./article-card";
 
 interface ArticlesGridProps {

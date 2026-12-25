@@ -1,4 +1,4 @@
-import { InstituteItem } from "../types/class";
+import { InstituteItem } from "@/types/class";
 
 export const INSTITUTE_SCHEDULES: InstituteItem[] = [
   {

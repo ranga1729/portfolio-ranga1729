@@ -41,13 +41,6 @@ export interface ProjectItem {
   githubUrl: string;
 }
 
-export interface ArticleItem {
-  title: string;
-  description: string;
-  coverImage: string;
-  url: string;
-}
-
 export interface RoleItem {
   title: string;
   image: StaticImageData | string;
@@ -58,24 +51,4 @@ export interface SocialLinkItem {
   label: string;
   href: string;
   icon: IconType;
-}
-
-export interface ClassSessionItem {
-  grade: string;
-  time: string;
-}
-
-export interface ClassDaySchedule {
-  day: string;
-  sessions: ClassSessionItem[];
-}
-
-export interface InstituteItem {
-  id: string;
-  name: string;
-  location: string;
-  logo?: string;
-  phone?: string;
-  mapUrl?: string;
-  schedules: ClassDaySchedule[];
 }

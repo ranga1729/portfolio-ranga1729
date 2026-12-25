@@ -1,5 +1,5 @@
+import { ClassSessionItem } from "@/types/class";
 import { Clock3 } from "lucide-react";
-import type { ClassSessionItem } from "@/types/general";
 
 interface ClassSessionProps {
   session: ClassSessionItem;

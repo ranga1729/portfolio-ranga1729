@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight, MapPin, Phone } from "lucide-react";
-import type { InstituteItem } from "@/types/general";
 import InstituteLogo from "./institute-logo";
+import { InstituteItem } from "@/types/class";
 
 interface InstituteInfoProps {
   institute: InstituteItem;

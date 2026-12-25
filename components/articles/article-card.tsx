@@ -7,7 +7,7 @@ import { ArrowUpRight } from "lucide-react";
 
 import ArticleCardCover from "./article-card-cover";
 import ArticleCardBody from "./article-card-body";
-import { ArticleItem } from "@/types/general";
+import { ArticleItem } from "@/types/articles";
 
 interface ArticleCardProps {
   article: ArticleItem;
