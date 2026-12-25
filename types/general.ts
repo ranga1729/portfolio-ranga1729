@@ -48,6 +48,7 @@ export interface RoleItem {
 }
 
 export interface SocialLinkItem {
+  id: string,
   label: string;
   href: string;
   icon: IconType;

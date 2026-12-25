@@ -24,6 +24,7 @@ Personal portfolio for **Ranga Mudunkotuwa** (software engineer + part-time O/L 
 
 - `app/page.tsx` → `/` (single-page portfolio composed from `components/*` sections).
 - `app/class/page.tsx` → `/class` (O/L ICT class schedule; metadata + JSON-LD in `components/class/`).
+- `app/articles/page.tsx` → `/articles` (articles listing; uses `data/articles.ts` + `components/articles/`).
 - `app/sli/page.tsx` → `/sli` (SL Inspire page; content in `components/sli/`, `data/sli.ts`).
 - `app/layout.tsx`: global fonts/metadata, `Header`/`Footer`, `PersonJsonLd`, Vercel analytics/speed insights; GA renders only when `NEXT_PUBLIC_GA_ID` is set.
 - `app/robots.ts`, `app/sitemap.ts`: crawler metadata (sitemap `lastModified` is hardcoded—update when publishing content changes).

@@ -19,7 +19,7 @@ export const ABOUTE_ME_SUB_TEXT = `
 
 export const NAV_ITEMS = [
   { label: "Projects", href: "/#projects" },
-  { label: "Articles", href: "/#articles" },
+  { label: "Articles", href: "/articles" },
   { label: "Contact", href: "/#contact" },
   { label: "Class-Schedule", href: "/class" },
   { label: "SLI", href: "/sli" },
@@ -485,26 +485,31 @@ export const TECH_STACKS: TechStackItem[] = [
 
 export const SOCIAL_LINKS: SocialLinkItem[] = [
   {
+    id: "facebook",
     label: "Facebook",
     href: "https://www.facebook.com/ranga1729/",
     icon: SiFacebook,
   },
   {
+    id: "instagram",
     label: "Instagram",
     href: "https://www.instagram.com/_ranga1729/",
     icon: SiInstagram,
   },
   {
+    id: "linkedin",
     label: "LinkedIn",
     href: "https://www.linkedin.com/in/rangabandara1729/",
     icon: SlSocialLinkedin,
   },
   {
+    id: "github",
     label: "GitHub",
     href: "https://github.com/ranga1729",
     icon: SiGithub,
   },
   {
+    id: "medium",
     label: "Medium",
     href: "https://medium.com/@rangamudunkotuwa1729",
     icon: SiMedium,
@@ -513,4 +518,4 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
 
 export const PERSONAL_NUMBER = "+94778252292"
 export const PERSONAL_EMAIL = "rangabandara1729@gmail.com"
-export const CV_LINK = "https://drive.google.com/file/d/1h3H05Qe74vNcQu6xcGt2yA0sUIIi11Wl/view?usp=drive_link"
+export const CV_LINK = "https://drive.google.com/file/d/1Gy6hr3StWbVpSBBqXX5v8ByIL9IRB-Nm/view?usp=sharing"

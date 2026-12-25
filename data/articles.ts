@@ -54,3 +54,5 @@ export const ARTICLES: ArticleItem[] = [
     url: "https://rangamudunkotuwa1729.medium.com/beauty-of-the-skip-list-data-structure-df5ffbdb867d",
   },
 ];
+
+export const ARTICLES_HEADER_DESCRIPTION = `Medium articles on AI, machine learning, web development, computer networking, computer science conecpts, and whatever I find interesting.`
