@@ -1,4 +1,5 @@
-import { INSTITUTE_SCHEDULES, PERSONAL_NUMBER } from "@/data/general";
+import { INSTITUTE_SCHEDULES } from "@/data/class";
+import { PERSONAL_NUMBER } from "@/data/general";
 
 const to24Hour = (time: string) => {
   const match = time.match(/(\d{1,2}):(\d{2})\s*(AM|PM)/i);

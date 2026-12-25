@@ -1,7 +1,8 @@
 import ClassScheduleHeader from "@/components/class/class-schedule-header";
 import ClassScheduleJsonLd from "@/components/class/class-schedule-json-ld";
 import InstituteCard from "@/components/class/institute-card";
-import { INSTITUTE_SCHEDULES, PERSONAL_NUMBER } from "@/data/general";
+import { INSTITUTE_SCHEDULES } from "@/data/class";
+import { PERSONAL_NUMBER } from "@/data/general";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
