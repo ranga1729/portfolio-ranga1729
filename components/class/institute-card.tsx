@@ -1,9 +1,9 @@
 "use client";
 
 import { motion } from "motion/react";
-import type { InstituteItem } from "@/types/general";
 import InstituteInfo from "./institute-info";
 import ScheduleDay from "./schedule-day";
+import { InstituteItem } from "@/types/class";
 
 interface InstituteCardProps {
   institute: InstituteItem;

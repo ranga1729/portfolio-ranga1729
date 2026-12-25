@@ -1,4 +1,4 @@
-import { ARTICLES } from "@/data/general";
+import { ARTICLES } from "@/data/articles";
 import SectionHeader from "../section-header";
 import ArticlesGrid from "./articles-grid";
 

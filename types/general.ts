@@ -41,13 +41,6 @@ export interface ProjectItem {
   githubUrl: string;
 }
 
-export interface ArticleItem {
-  title: string;
-  description: string;
-  coverImage: string;
-  url: string;
-}
-
 export interface RoleItem {
   title: string;
   image: StaticImageData | string;
