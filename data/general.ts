@@ -1,4 +1,4 @@
-import { ArticleItem, EducationItem, ExperienceItem, InstituteItem, ProjectItem, RoleItem, SocialLinkItem } from "@/types/general";
+import { ArticleItem, EducationItem, ExperienceItem, ProjectItem, RoleItem, SocialLinkItem } from "@/types/general";
 import { Book, BookCheck, Certificate, EthernetPort, GraduationCap } from "lucide-react";
 import { SiFacebook, SiGithub, SiInstagram, SiMedium } from "react-icons/si";
 import { SlSocialLinkedin } from "react-icons/sl";
@@ -563,94 +563,6 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
     label: "Medium",
     href: "https://medium.com/@rangamudunkotuwa1729",
     icon: SiMedium,
-  },
-];
-
-
-export const INSTITUTE_SCHEDULES: InstituteItem[] = [
-  {
-    id: "siyes",
-    name: "Siyes Institute",
-    location: "Homagama",
-    logo: "/images/institutes/siyes.jpg",
-    phone: "+0768807675",
-    mapUrl: "https://maps.app.goo.gl/QxRadp6KRAQ5mqu58",
-    schedules: [
-      {
-        day: "Thursday",
-        sessions: [
-          {
-            grade: "Grade 06 + Grade 07",
-            time: "5:00 PM – 7:00 PM",
-          },
-        ],
-      },
-      {
-        day: "Friday",
-        sessions: [
-          {
-            grade: "Grade 08",
-            time: "5:00 PM – 7:00 PM",
-          },
-        ],
-      },
-      {
-        day: "Sunday",
-        sessions: [
-          {
-            grade: "Grade 09",
-            time: "2:00 PM – 4:00 PM",
-          },
-          {
-            grade: "Grade 10",
-            time: "4:00 PM – 6:00 PM",
-          },
-          {
-            grade: "Grade 11",
-            time: "6:00 PM – 8:30 PM",
-          },
-        ],
-      },
-    ],
-  },
-  {
-    id: "thakshila",
-    name: "Thakshila Institute",
-    location: "Habarakada",
-    logo: "/images/institutes/thakshila.jpeg",
-    phone: "+94769622770",
-    mapUrl: "https://maps.app.goo.gl/N4bCatEuRj4p2Pxt9",
-    schedules: [
-      {
-        day: "Saturday",
-        sessions: [
-          {
-            grade: "Grade 6",
-            time: "9:30 AM – 11:30 AM"
-          },
-          {
-            grade: "Grade 7",
-            time: "Not Finalized"
-          },
-          {
-            grade: "Grade 8",
-            time: "Not Finalized"
-          },
-          {
-            grade: "Grade 9",
-            time: "Not Finalized"
-          },
-          {
-            grade: "Grade 10",
-            time: "12:00 PM – 3:00 PM",
-          },
-          {
-            grade: "Grade 11",
-            time: "6:00 PM – 8:30 PM",
-          },
-        ],
-      },
-    ],
   },
 ];
 
