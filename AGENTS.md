@@ -10,53 +10,38 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 # Project overview
 
-Personal portfolio website for **Ranga Mudunkotuwa** (software engineer + part-time O/L ICT tutor in Sri Lanka). The site showcases experience, projects, education, tech stack, articles, and a dedicated ICT class schedule page.
+Personal portfolio for **Ranga Mudunkotuwa** (software engineer + part-time O/L ICT tutor, Sri Lanka). Next.js 16 App Router + React 19 + TypeScript (`strict: true`), Tailwind CSS v4 (`app/globals.css` uses `@theme inline` tokens), `motion`/`gsap`, `lucide-react`/`react-icons`, shadcn/Radix primitives (`components.json`, `@/components/ui`).
 
-- Framework: Next.js (App Router) + React + TypeScript
-- Styling: Tailwind CSS v4 (with `@theme inline` tokens in `app/globals.css`), `tw-animate-css`, `shadcn`/Radix primitives
-- Animation: `motion` (Framer Motion API), `gsap` (used by some animated components)
-- Icons: `lucide-react`, `react-icons`
-- Package manager/scripts: `npm` (`npm run dev`, `npm run build`, `npm run lint`)
+## Commands (npm; `package-lock.json` present)
 
-## Routes
+- `npm run dev` — Next dev server
+- `npm run build` — production build
+- `npm run start` — serve production build
+- `npm run lint` — ESLint (`eslint.config.mjs`, Next core-web-vitals + TS rules)
+- No test script is configured. There is no `typecheck` script; use `npx tsc --noEmit` when a type check is needed.
 
-- `/` (`app/page.tsx`): single-page portfolio composed of section components.
-- `/class` (`app/class/page.tsx`): O/L ICT class schedule (2027) for institutes.
+## Routes / structure
 
-## Source-of-truth data
+- `app/page.tsx` → `/` (single-page portfolio composed from `components/*` sections).
+- `app/class/page.tsx` → `/class` (O/L ICT class schedule; metadata + JSON-LD in `components/class/`).
+- `app/sli/page.tsx` → `/sli` (SL Inspire page; content in `components/sli/`, `data/sli.ts`).
+- `app/layout.tsx`: global fonts/metadata, `Header`/`Footer`, `PersonJsonLd`, Vercel analytics/speed insights; GA renders only when `NEXT_PUBLIC_GA_ID` is set.
+- `app/robots.ts`, `app/sitemap.ts`: crawler metadata (sitemap `lastModified` is hardcoded—update when publishing content changes).
 
-- `types/general.ts`: all shared content types.
-- `data/general.ts`: **all site content/data** (nav, about text, roles, experience, education, projects, tech stack, articles, socials, institute schedules, contact details, CV link).  
-  When updating site content, prefer editing `data/general.ts` (and types only if the shape changes).
+## Source of truth for content
 
-## Key folders
+- `types/general.ts` and `types/class.ts`/`types/articles.ts`/`types/sli.ts`: shared shapes.
+- `data/general.ts`: main site content (nav, about, roles, experience, education, projects, tech stack, socials, contact/CV). Prefer editing data here over hardcoding copy in components.
+- `data/class.ts`: institute schedules/contact/map data used by `/class` and class JSON-LD.
+- `data/articles.ts`: article cards/metadata.
+- When changing names, phone numbers, URLs, schedules, or profile claims, keep these in sync: `data/general.ts`, `data/class.ts`, `components/person-json-ld.tsx`, `components/class/class-schedule-json-ld.tsx`, `app/layout.tsx` metadata, `public/llms.txt`, and route metadata.
 
-- `app/`: routes, global layout/metadata, global styles, `robots.ts`, `sitemap.ts`.
-- `components/`: UI and page sections.
-  - `components/hero/`, `components/work-experience/`, `components/education/`, `components/projects/`, `components/tech-stack/`, `components/articles/`, `components/contact/`, `components/class/`: feature sections.
-  - `components/background/`: decorative visual backgrounds (Aurora, etc.).
-  - `components/ui/`: shared UI primitives (shadcn-style).
-- `public/`: static assets (`public/images/...`, `public/llms.txt`, logo).
+## Project-specific conventions / gotchas
 
-## SEO / GEO / AEO files
+- Use `@/` imports. Keep components typed against `types/*`.
+- Match existing visual language (dark theme, mono labels, `font-heading`, bordered cards, subtle motion). Preserve basic a11y (semantic sections/headings, alt text, focus-visible, labels for icon-only links).
+- `next.config.ts` enables `cacheComponents` and partial prerendering/prefetching; follow Next 16 App Router constraints when adding data fetching or dynamic behavior.
+- Canonical site URL defaults to `https://rangamudunkotuwa.vercel.app` but is driven by `NEXT_PUBLIC_SITE_URL` in layout/robots/sitemap/JSON-LD. Set it for non-default deployments.
+- `public/llms.txt` is manually maintained (not generated). It currently contains class/profile facts that can drift from `data/class.ts`; update it alongside content changes.
+- No `.github` workflows or repo-local OpenCode config are present.
 
-- `app/layout.tsx`: global metadata (title template, description, OG/Twitter, robots).
-- `app/robots.ts`, `app/sitemap.ts`: crawler metadata.
-- `components/person-json-ld.tsx`: JSON-LD structured data injected in root layout.
-- `public/llms.txt`: LLM-facing site summary.
-
-Keep these consistent with real content (names, phone numbers, URLs, schedules). `NEXT_PUBLIC_SITE_URL` should be the canonical deployed origin.
-
-## Conventions
-
-- Use the `@/` import alias for project files.
-- Keep components typed against `types/general.ts`.
-- Match existing visual language (dark theme, mono labels, `font-heading` for headings, bordered cards, subtle motion).
-- Preserve accessibility basics: semantic sections/headings, `alt` text, focus-visible styles, `aria-label`s for icon-only links.
-- Prefer small, local changes; avoid refactors unrelated to the task.
-
-## Known content/SEO follow-ups (do not guess; confirm when changing)
-
-- `public/llms.txt` and some metadata contain placeholder/old values (e.g. `https://your-project.vercel.app`, inquiry phone) that must match `data/general.ts` and the real deployed URL.
-- `components/person-json-ld.tsx` should emit `telephone` as a string value (currently structured incorrectly).
-- `app/layout.tsx` has `metadataBase` commented out; enabling it with the real site URL is usually desirable once the canonical domain is confirmed.
