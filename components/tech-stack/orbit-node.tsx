@@ -8,7 +8,7 @@ import {
   useTransform,
   type MotionValue,
 } from "motion/react";
-import type { TechStackItem } from "@/data/general";
+import { TechStackItem } from "@/types/tech-stacks";
 
 interface OrbitNodeProps {
   item: TechStackItem;

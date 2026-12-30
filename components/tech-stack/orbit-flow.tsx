@@ -3,9 +3,9 @@
 import { useMemo } from "react";
 import Image from "next/image";
 import { motion } from "motion/react";
-import type { TechStackItem } from "@/data/general";
 import OrbitCore from "./orbit-core";
 import OrbitRing from "./orbit-ring";
+import { TechStackItem } from "@/types/tech-stacks";
 
 interface OrbitFlowProps {
   items: TechStackItem[];

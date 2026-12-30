@@ -7,8 +7,8 @@ import {
   useMotionValue,
   useReducedMotion,
 } from "motion/react";
-import type { TechStackItem } from "@/data/general";
 import OrbitNode from "./orbit-node";
+import { TechStackItem } from "@/types/tech-stacks";
 
 interface OrbitRingProps {
   items: TechStackItem[];

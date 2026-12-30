@@ -1,4 +1,4 @@
-import { TECH_STACKS } from "@/data/general";
+import { TECH_STACKS } from "@/data/tech-stacks";
 import SectionHeader from "../section-header";
 import OrbitFlow from "./orbit-flow";
 
