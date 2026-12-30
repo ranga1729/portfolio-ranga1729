@@ -1,4 +1,4 @@
-import { ProjectItem } from "@/types/general";
+import { ProjectItem } from "@/types/projects";
 import ProjectCard from "./project-card";
 
 interface ProjectsGridProps {

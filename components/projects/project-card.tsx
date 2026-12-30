@@ -3,8 +3,8 @@
 import Link from "next/link";
 import { motion } from "motion/react";
 import ProjectCardBody from "./project-card-body";
-import { ProjectItem } from "@/types/general";
 import ProjectTechStack from "./project-tech-stack";
+import { ProjectItem } from "@/types/projects";
 
 interface ProjectCardProps {
   project: ProjectItem;

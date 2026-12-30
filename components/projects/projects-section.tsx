@@ -1,4 +1,4 @@
-import { PROJECTS } from "@/data/general";
+import { PROJECTS } from "@/data/projects";
 import SectionHeader from "../section-header";
 import ProjectsGrid from "./projects-grid";
 
