@@ -1,9 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { motion } from "motion/react";
 import ProjectCardBody from "./project-card-body";
 import ProjectTechStack from "./project-tech-stack";
+import ProjectCardActions from "./project-card-actions";
 import { ProjectItem } from "@/types/projects";
 
 interface ProjectCardProps {
@@ -20,23 +20,23 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
       transition={{ duration: 0.45, delay: index * 0.08 }}
       className="h-full"
     >
-      <Link
-        href={project.githubUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={`View ${project.title} repository on GitHub`}
-        className="group flex h-full flex-col rounded-xl border border-border bg-card/70 p-5 transition-colors duration-300 hover:border-accent focus-visible:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:p-6"
-      >
-        {/* <ProjectCardHeader index={index} /> */}
-
+      <article className="group flex h-full flex-col rounded-xl border border-border bg-card/70 p-5 transition-colors duration-300 hover:border-accent sm:p-6">
         <div className="mb-6 flex-1">
           <ProjectCardBody
             title={project.title}
             description={project.description}
           />
         </div>
-        <ProjectTechStack techStack={project.techStack} />
-      </Link>
+
+        <div className="mt-auto flex flex-col gap-4">
+          <ProjectTechStack techStack={project.techStack} />
+          <ProjectCardActions
+            title={project.title}
+            githubUrl={project.githubUrl}
+            deployedUrl={project.deployedUrl}
+          />
+        </div>
+      </article>
     </motion.div>
   );
 }

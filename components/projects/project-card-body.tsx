@@ -8,7 +8,7 @@ export default function ProjectCardBody({
   description,
 }: ProjectCardBodyProps) {
   return (
-    <div className="mt-5">
+    <div>
       <h3 className="font-heading text-lg font-semibold tracking-tight text-foreground sm:text-xl">
         {title}
       </h3>

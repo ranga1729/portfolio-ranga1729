@@ -20,6 +20,7 @@ export const PROJECTS: ProjectItem[] = [
       "Social Media Marketing",
     ],
     githubUrl: "https://github.com/ranga1729/coastal-suites-weligama.git",
+    deployedUrl: "https://coastalsuitesw.vercel.app/calendar"
   },
   {
     title: "Koa - Clothing",
@@ -41,6 +42,7 @@ export const PROJECTS: ProjectItem[] = [
       "Azure Communication Service",
     ],
     githubUrl: "https://github.com/ranga1729/wichithra-clothing.git",
+    deployedUrl: "https://www.koaclothing.shop/"
   },
   {
     title: "FaceTrack",
@@ -57,6 +59,7 @@ export const PROJECTS: ProjectItem[] = [
       "JavaScript",
     ],
     githubUrl: "https://github.com/ranga1729/facetrack.git",
+    deployedUrl: null
   },
   {
     title: "Wine Analytics: Dashboard (NLP)",
@@ -74,5 +77,6 @@ export const PROJECTS: ProjectItem[] = [
       "Dash",
     ],
     githubUrl: "https://github.com/Lithasa/WineAnalytics.git",
+    deployedUrl: null
   },
 ];

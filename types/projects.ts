@@ -2,5 +2,6 @@ export interface ProjectItem {
   title: string;
   description: string;
   techStack: string[];
-  githubUrl: string;
+  githubUrl: string | null;
+  deployedUrl: string | null;
 }
