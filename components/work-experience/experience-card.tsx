@@ -3,7 +3,7 @@
 import { motion } from "motion/react";
 import CompanyHeader from "./company-header";
 import CompanyProjects from "./company-projects";
-import { ExperienceItem } from "@/types/general";
+import { ExperienceItem } from "@/types/experience";
 
 interface ExperienceCardProps {
   experience: ExperienceItem;

@@ -1,4 +1,4 @@
-import { HighlightItem } from "@/types/general";
+import { HighlightItem } from "@/types/experience";
 
 interface ProjectContributionsProps {
   highlights: HighlightItem[];

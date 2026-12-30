@@ -1,7 +1,7 @@
 import ProjectHeader from "./project-header";
 import ProjectTechStack from "./project-tech-stack";
 import ProjectContributions from "./project-contributions";
-import { WorkProject } from "@/types/general";
+import { WorkProject } from "@/types/experience";
 
 interface CompanyProjectsProps {
   projects: WorkProject[];

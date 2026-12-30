@@ -1,4 +1,4 @@
-import { WORK_EXPERIENCES } from "@/data/general";
+import { WORK_EXPERIENCES } from "@/data/experience";
 import SectionHeader from "../section-header";
 import ExperienceCard from "./experience-card";
 
