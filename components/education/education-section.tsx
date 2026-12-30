@@ -1,6 +1,6 @@
 'use client'
 
-import { EDUCATION_HISTORY } from "@/data/general";
+import { EDUCATION_HISTORY } from "@/data/education";
 import SectionHeader from "../section-header";
 import EducationTimeline from "./education-timeline";
 

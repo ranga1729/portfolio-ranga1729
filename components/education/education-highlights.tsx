@@ -1,4 +1,4 @@
-import { EducationHighlight } from "@/types/general";
+import { EducationHighlight } from "@/types/education";
 
 interface EducationHighlightsProps {
   highlights: EducationHighlight[];

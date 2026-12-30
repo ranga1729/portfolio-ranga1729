@@ -3,7 +3,7 @@
 import { useRef } from "react";
 import { motion, useScroll, useSpring, useTransform } from "motion/react";
 import EducationTimelineItem from "./education-timeline-item";
-import { EducationItem } from "@/types/general";
+import { EducationItem } from "@/types/education";
 
 interface EducationTimelineProps {
   items: EducationItem[];

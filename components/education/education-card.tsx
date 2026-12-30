@@ -1,4 +1,4 @@
-import { EducationItem } from "@/types/general";
+import { EducationItem } from "@/types/education";
 import EducationCardHeader from "./education-card-header";
 import EducationHighlights from "./education-highlights";
 

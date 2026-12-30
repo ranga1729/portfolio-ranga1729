@@ -1,20 +1,5 @@
-import { LucideIcon } from "lucide-react/types";
 import { StaticImageData } from "next/image";
 import { IconType } from "react-icons";
-
-export interface EducationHighlight {
-  label: string;
-  value: string;
-}
-
-export interface EducationItem {
-  period: string;
-  title: string;
-  institution: string;
-  icon: LucideIcon;
-  status?: string;
-  highlights: EducationHighlight[];
-}
 
 export interface ProjectItem {
   title: string;

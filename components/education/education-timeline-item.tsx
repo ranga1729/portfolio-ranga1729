@@ -3,7 +3,7 @@
 import { motion, type Variants } from "motion/react";
 import TimelineNode from "./timeline-node";
 import EducationCard from "./education-card";
-import { EducationItem } from "@/types/general";
+import { EducationItem } from "@/types/education";
 
 interface EducationTimelineItemProps {
   item: EducationItem;
